@@ -113,7 +113,7 @@ export const projects = [
     ],
     tags: ['React', 'Node.js', 'Express', 'MongoDB', 'Tailwind'],
     year: '2025',
-    href: '',
+    href: 'https://asifghaus350.github.io/Watch-strap-Platform/',
     repo: 'https://github.com/asifghaus350/Watch-strap-Platform',
     featured: true,
   },
@@ -128,8 +128,23 @@ export const projects = [
     ],
     tags: ['React', 'Node.js', 'PostgreSQL', 'Tailwind'],
     year: '2026',
-    href: '',
+    href: 'https://asifghaus350.github.io/Helpdesk-management-system/',
     repo: 'https://github.com/asifghaus350/helpdesk-management-system',
+    featured: true,
+  },
+  {
+    title: 'Department Management System',
+    blurb:
+      'Full-featured department management platform for organizing teams, projects, and resources within an organization.',
+    highlights: [
+      'Role-based access control for managers and employees',
+      'Project assignment and task tracking system',
+      'Department budget and resource allocation tools',
+    ],
+    tags: ['React', 'Node.js', 'Express', 'PostgreSQL', 'Tailwind'],
+    year: '2026',
+    href: 'https://asifghaus350.github.io/department-management-system/',
+    repo: 'https://github.com/asifghaus350/department-management-system',
     featured: true,
   },
   {
