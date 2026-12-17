@@ -113,7 +113,7 @@ export const projects = [
     ],
     tags: ['React', 'Node.js', 'Express', 'MongoDB', 'Tailwind'],
     year: '2025',
-    href: 'https://asifghaus350.github.io/Watch-strap-Platform/',
+    href: 'https://watch-strap.onrender.com/',
     repo: 'https://github.com/asifghaus350/Watch-strap-Platform',
     featured: true,
   },
